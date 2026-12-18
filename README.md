@@ -17,7 +17,7 @@ HelloWorldClaude is a single, self-contained HTML page that shows "Hello, World!
 Nothing to install. Get the files:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/johnnybainguyen/HelloWorldClaude.git
 cd HelloWorldClaude
 ```
 
